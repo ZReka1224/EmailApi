@@ -1,6 +1,10 @@
-﻿namespace SendMailApi.Services.Interfaces
+﻿using SendMailApi.Models.DTOs;
+
+namespace SendMailApi.Services.Interfaces
 {
     public interface ISend
     {
+        Task SendMail(SendMailDto sendMailDto);
+        Task<object> SaveEmail(SendMailDto sendMailDto);
     }
 }
